@@ -1,4 +1,4 @@
-# Keeps the casks of 3D Hoard Deck, Ragin DMS and Rule Engine UI on the latest published release.
+# Keeps the casks of 3D Hoard Deck, Ragin DMS, Rule Engine UI and Wayfold on the latest published release.
 # Runs every hour and can be started by hand (Actions › Update casks › Run workflow) right after publishing.
 # ssh-connect is not handled here: GoReleaser writes Casks/ssh-connect.rb on each ssh-connect release.
 name: Update casks

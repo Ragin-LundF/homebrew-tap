@@ -7,6 +7,7 @@ brew install --cask ragin-lundf/tap/3d-hoard-deck   # 3D Hoard Deck: library for
 brew install --cask ragin-lundf/tap/ragin-dms       # Ragin DMS: document management
 brew install --cask ragin-lundf/tap/ruleengine-ui   # Rule Engine visual editor
 brew install --cask ragin-lundf/tap/ssh-connect     # ssh-connect: terminal UI for SSH servers
+brew install --cask ragin-lundf/tap/wayfold         # Wayfold: file manager, alternative to Finder
 ```
 
 Update with `brew upgrade`. 3D Hoard Deck updates itself from version 1.1.0 on, so `brew upgrade` skips it;
