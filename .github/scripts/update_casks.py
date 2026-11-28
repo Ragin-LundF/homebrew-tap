@@ -29,6 +29,10 @@ APPS = {
         "repo": "Ragin-LundF/rule-engine",
         "assets": {"ARM": r"\.dmg$"},
     },
+    "wayfold": {
+        "repo": "Ragin-LundF/wayfold",
+        "assets": {"ARM": r"_aarch64\.dmg$"},
+    },
 }
 
 
