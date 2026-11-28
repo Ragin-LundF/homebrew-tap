@@ -4,7 +4,7 @@ cask "wayfold" do
   sha256 "@@SHA256_ARM@@"
 
   url "@@URL_ARM@@"
-  name "Wayfold"
+  name "WayFold"
   desc "File manager and Finder alternative with tabs, previews and a terminal"
   homepage "https://github.com/Ragin-LundF/wayfold"
 
@@ -17,9 +17,9 @@ cask "wayfold" do
   depends_on arch: :arm64
   depends_on :macos
 
-  app "Wayfold.app"
+  app "WayFold.app"
 
-  # Only Wayfold's own settings, favorites and session; the files you browsed stay untouched.
+  # Only WayFold's own settings, favorites and session; the files you browsed stay untouched.
   zap trash: [
     "~/Library/Application Support/Wayfold",
     "~/Library/Preferences/dev.wayfold.Wayfold.plist",
