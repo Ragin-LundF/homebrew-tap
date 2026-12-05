@@ -25,6 +25,10 @@ APPS = {
         "repo": "Ragin-LundF/ragin-dms",
         "assets": {"ARM": r"_aarch64\.dmg$"},
     },
+    "rudownloader": {
+        "repo": "Ragin-LundF/rudownloader",
+        "assets": {"ARM": r"^RuDownloader-.+\.dmg$"},
+    },
     "ruleengine-ui": {
         "repo": "Ragin-LundF/rule-engine",
         "assets": {"ARM": r"\.dmg$"},
