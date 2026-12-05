@@ -5,6 +5,7 @@ Install an app with its full name. That is all you need, also with Homebrew 6 an
 ```sh
 brew install --cask ragin-lundf/tap/3d-hoard-deck   # 3D Hoard Deck: library for 3D printable files
 brew install --cask ragin-lundf/tap/ragin-dms       # Ragin DMS: document management
+brew install --cask ragin-lundf/tap/rudownloader    # RuDownloader: download manager
 brew install --cask ragin-lundf/tap/ruleengine-ui   # Rule Engine visual editor
 brew install --cask ragin-lundf/tap/ssh-connect     # ssh-connect: terminal UI for SSH servers
 brew install --cask ragin-lundf/tap/wayfold         # WayFold: file manager, alternative to Finder
