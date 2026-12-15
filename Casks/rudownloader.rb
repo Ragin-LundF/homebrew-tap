@@ -15,7 +15,7 @@ cask "rudownloader" do
 
   # The release builds the DMG on an Apple Silicon runner only.
   depends_on arch: :arm64
-  depends_on macos: ">= :big_sur"
+  depends_on macos: :big_sur
 
   app "RuDownloader.app"
 
